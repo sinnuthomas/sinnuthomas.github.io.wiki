@@ -1,1 +1,1 @@
-Welcome to the sinnuthomas.github.io wiki!
+Welcome to the sinnuthomas.github.io home!
